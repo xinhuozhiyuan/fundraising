@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "xinhuo-donation-react",
+  "compatibility_date": "2025-09-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "@tanstack/react-start/server-entry",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "xinhuo-donation-db",
+      "database_id": "TODO_REPLACE_WITH_REAL_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "WECHAT_QR_IMAGE": "/wechat-qr.png",
+    "ALIPAY_QR_IMAGE": "/alipay-qr.jpg"
+  }
+}

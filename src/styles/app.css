@@ -1,0 +1,78 @@
+@import 'tailwindcss' source('../');
+
+@layer base {
+  html,
+  body {
+    @apply min-h-full bg-orange-50 text-zinc-800 antialiased;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-orange-50 via-amber-50 to-zinc-100;
+  }
+}
+
+@layer utilities {
+  .animate-float-slow {
+    animation: float-slow 14s ease-in-out infinite;
+  }
+
+  .ticker-track {
+    animation: ticker 40s linear infinite;
+  }
+
+  .firework {
+    @apply absolute block h-32 w-32 rounded-full opacity-0;
+    background: radial-gradient(circle, rgba(251, 191, 36, 0.45), transparent 62%);
+    animation: firework 0.9s ease-out forwards;
+  }
+
+  .firework-a {
+    left: 10%;
+    top: 12%;
+  }
+
+  .firework-b {
+    right: 12%;
+    top: 8%;
+    animation-delay: 0.14s;
+  }
+
+  .firework-c {
+    left: 40%;
+    top: 22%;
+    animation-delay: 0.22s;
+  }
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes firework {
+  0% {
+    transform: scale(0.45);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}

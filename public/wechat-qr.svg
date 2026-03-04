@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" rx="48" fill="#F8FFF9"/>
+  <rect x="52" y="52" width="536" height="536" rx="32" fill="white" stroke="#D8EBD9" stroke-width="8"/>
+  <rect x="96" y="96" width="128" height="128" rx="16" fill="#2F93C8"/>
+  <rect x="112" y="112" width="96" height="96" rx="10" fill="white"/>
+  <rect x="128" y="128" width="64" height="64" rx="8" fill="#2F93C8"/>
+  <rect x="416" y="96" width="128" height="128" rx="16" fill="#2F93C8"/>
+  <rect x="432" y="112" width="96" height="96" rx="10" fill="white"/>
+  <rect x="448" y="128" width="64" height="64" rx="8" fill="#2F93C8"/>
+  <rect x="96" y="416" width="128" height="128" rx="16" fill="#2F93C8"/>
+  <rect x="112" y="432" width="96" height="96" rx="10" fill="white"/>
+  <rect x="128" y="448" width="64" height="64" rx="8" fill="#2F93C8"/>
+  <g fill="#153D53">
+    <rect x="278" y="280" width="24" height="24" rx="5"/>
+    <rect x="318" y="280" width="24" height="24" rx="5"/>
+    <rect x="358" y="280" width="24" height="24" rx="5"/>
+    <rect x="278" y="320" width="24" height="24" rx="5"/>
+    <rect x="358" y="320" width="24" height="24" rx="5"/>
+    <rect x="278" y="360" width="24" height="24" rx="5"/>
+    <rect x="318" y="360" width="24" height="24" rx="5"/>
+    <rect x="358" y="360" width="24" height="24" rx="5"/>
+    <rect x="238" y="280" width="24" height="24" rx="5"/>
+    <rect x="398" y="360" width="24" height="24" rx="5"/>
+    <rect x="398" y="400" width="24" height="24" rx="5"/>
+    <rect x="358" y="440" width="24" height="24" rx="5"/>
+    <rect x="318" y="480" width="24" height="24" rx="5"/>
+    <rect x="278" y="440" width="24" height="24" rx="5"/>
+  </g>
+  <text x="320" y="594" text-anchor="middle" fill="#2F93C8" font-size="26" font-family="Noto Sans SC, PingFang SC, sans-serif">微信捐款码（示例，可替换）</text>
+</svg>
