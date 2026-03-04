@@ -8,12 +8,18 @@
     {
       "binding": "DB",
       "database_name": "xinhuo-donation-db",
-      "database_id": "TODO_REPLACE_WITH_REAL_D1_DATABASE_ID",
+      "database_id": "b394494a-7d8c-48bc-bb63-5cdf86f209cd",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
     "WECHAT_QR_IMAGE": "/wechat-qr.png",
     "ALIPAY_QR_IMAGE": "/alipay-qr.jpg"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "donate.xhvol.cn/*",
+      "custom_domain": true
+    }
+  ]
 }
